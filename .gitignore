@@ -1,0 +1,22 @@
+# build artifacts
+/bench/bin/
+/implementations/**/target/
+/implementations/**/build/
+/implementations/**/bin/
+/implementations/**/obj/
+*.o
+*.out
+*.class
+*.pyc
+__pycache__/
+.DS_Store
+
+# local scratch
+/tmp/
+*.tmp
+
+# keep results/reports dirs but ignore accidental large local dumps? (results should be committed intentionally)
+# results/*.json are kept by default
+
+# generated inputs (regenerate with scripts/generate_inputs.py)
+workloads/inputs/

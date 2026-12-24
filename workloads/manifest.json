@@ -1,0 +1,367 @@
+{
+  "schema": "zyq-bench-workloads-v1",
+  "version": "0.1.0",
+  "seed_note": "All inputs are deterministic. LCG seed=123456789 where used. No random clock/time.",
+  "workloads": [
+    {
+      "id": "P01",
+      "name": "int_arith",
+      "family": "Arithmétique entière",
+      "input_kind": "arg:n",
+      "output_kind": "stdout",
+      "sizes": {
+        "S": {
+          "n": 100000,
+          "input_file": null,
+          "input_sha256": null,
+          "expected_file": "workloads/expected/p01_S.expected.txt",
+          "expected_sha256": "2846966c573498c132647a998736a8fab5cdc7b78fb6dd06365d3773cfd93932"
+        },
+        "M": {
+          "n": 1000000,
+          "input_file": null,
+          "input_sha256": null,
+          "expected_file": "workloads/expected/p01_M.expected.txt",
+          "expected_sha256": "00ca54dd5769dea72fdb3c2c6693ea5ca57fb8a37ad42c38c3d1450dde256b80"
+        },
+        "L": {
+          "n": 5000000,
+          "input_file": null,
+          "input_sha256": null,
+          "expected_file": "workloads/expected/p01_L.expected.txt",
+          "expected_sha256": "5fd6a263e7d2505b799e02f7679d7c7f059e931bbbe9b2396797f1559051a784"
+        }
+      }
+    },
+    {
+      "id": "P02",
+      "name": "float_math",
+      "family": "Flottants",
+      "input_kind": "arg:n",
+      "output_kind": "stdout",
+      "sizes": {
+        "S": {
+          "n": 100000,
+          "input_file": null,
+          "input_sha256": null,
+          "expected_file": "workloads/expected/p02_S.expected.txt",
+          "expected_sha256": "7ce4353d6898fb356546a2de84c6a6171c960a429eadbe043ba1de0a0c7a282b"
+        },
+        "M": {
+          "n": 1000000,
+          "input_file": null,
+          "input_sha256": null,
+          "expected_file": "workloads/expected/p02_M.expected.txt",
+          "expected_sha256": "fda720b70898350fac9d8c61aafd25c4d38e4c50a35ff6a831c713bf1aaf084d"
+        },
+        "L": {
+          "n": 5000000,
+          "input_file": null,
+          "input_sha256": null,
+          "expected_file": "workloads/expected/p02_L.expected.txt",
+          "expected_sha256": "8ab57f1386a71fa8bfbf95b56345f924b897f84f425f2ab947f5696f5a526e3f"
+        }
+      }
+    },
+    {
+      "id": "P03",
+      "name": "matrix_mul",
+      "family": "Matrices",
+      "input_kind": "arg:n",
+      "output_kind": "stdout",
+      "sizes": {
+        "S": {
+          "n": 64,
+          "input_file": null,
+          "input_sha256": null,
+          "expected_file": "workloads/expected/p03_S.expected.txt",
+          "expected_sha256": "4ea09da758fa33344bd95e7eb32c9760a4082682ab4ded007cc7c02ad5f13c85"
+        },
+        "M": {
+          "n": 192,
+          "input_file": null,
+          "input_sha256": null,
+          "expected_file": "workloads/expected/p03_M.expected.txt",
+          "expected_sha256": "26bdb715f5677fd51891e74a3439dcef591a08481e44c13c1053a06b1ffca26f"
+        },
+        "L": {
+          "n": 384,
+          "input_file": null,
+          "input_sha256": null,
+          "expected_file": "workloads/expected/p03_L.expected.txt",
+          "expected_sha256": "ae8df68c06a31f5ce16ba2db7240c8aa6c1bb27a30a5b16002ce00749569c6b7"
+        }
+      }
+    },
+    {
+      "id": "P04",
+      "name": "sort",
+      "family": "Tri",
+      "input_kind": "arg:n",
+      "output_kind": "stdout",
+      "sizes": {
+        "S": {
+          "n": 10000,
+          "input_file": null,
+          "input_sha256": null,
+          "expected_file": "workloads/expected/p04_S.expected.txt",
+          "expected_sha256": "a47fcb1b56f129d9889e13658c4fba0d3e5fa3153770404d0864a38622b1b83b"
+        },
+        "M": {
+          "n": 100000,
+          "input_file": null,
+          "input_sha256": null,
+          "expected_file": "workloads/expected/p04_M.expected.txt",
+          "expected_sha256": "178d909815eb0d6dd1a858ad117270ad76745ca105e4ec85a4dcc431cdbfd7f0"
+        },
+        "L": {
+          "n": 500000,
+          "input_file": null,
+          "input_sha256": null,
+          "expected_file": "workloads/expected/p04_L.expected.txt",
+          "expected_sha256": "9c6e37aa87d676baf1bb8e12ac8bdd3be7b5b0f1dd456bcc353e61a8376076b4"
+        }
+      }
+    },
+    {
+      "id": "P05",
+      "name": "hashmap",
+      "family": "Hash maps",
+      "input_kind": "arg:n",
+      "output_kind": "stdout",
+      "sizes": {
+        "S": {
+          "n": 50000,
+          "input_file": null,
+          "input_sha256": null,
+          "expected_file": "workloads/expected/p05_S.expected.txt",
+          "expected_sha256": "650612d4e17b8369c8180627c06d7e2d5b4e79e4722db7f4a2c7a0b098f8fb98"
+        },
+        "M": {
+          "n": 200000,
+          "input_file": null,
+          "input_sha256": null,
+          "expected_file": "workloads/expected/p05_M.expected.txt",
+          "expected_sha256": "1b217cb11395c45c0d9d07b75bf3a1baeafc76bd0d5a25dfcc536f7647ce807a"
+        },
+        "L": {
+          "n": 500000,
+          "input_file": null,
+          "input_sha256": null,
+          "expected_file": "workloads/expected/p05_L.expected.txt",
+          "expected_sha256": "6a6727f9fe0964a2b310bf579c8733d3a293251861ebae0e022ea4b60e779dcd"
+        }
+      }
+    },
+    {
+      "id": "P06",
+      "name": "strings",
+      "family": "Chaînes",
+      "input_kind": "arg:n",
+      "output_kind": "stdout",
+      "sizes": {
+        "S": {
+          "n": 10000,
+          "input_file": null,
+          "input_sha256": null,
+          "expected_file": "workloads/expected/p06_S.expected.txt",
+          "expected_sha256": "74423be9e96386df01ec3114044f3342793caa7c2a27fde31ccde3c79c738719"
+        },
+        "M": {
+          "n": 100000,
+          "input_file": null,
+          "input_sha256": null,
+          "expected_file": "workloads/expected/p06_M.expected.txt",
+          "expected_sha256": "069222b006ee3fa08f3c48aaa1026508a6fcaa75d5ae3d93fe0e689cd8d72fa9"
+        },
+        "L": {
+          "n": 500000,
+          "input_file": null,
+          "input_sha256": null,
+          "expected_file": "workloads/expected/p06_L.expected.txt",
+          "expected_sha256": "8b7d3b6faa89b73d27599763bdebcf43b48964f2163816d1833310c80e2b8fce"
+        }
+      }
+    },
+    {
+      "id": "P07",
+      "name": "json",
+      "family": "JSON",
+      "input_kind": "file:json",
+      "output_kind": "stdout",
+      "sizes": {
+        "S": {
+          "n": 1000,
+          "input_file": "workloads/inputs/p07_S.json",
+          "input_sha256": "8e83739f0f81af8aa022ed0ea16324e40c4cab540da35d7cd226794dfa34ce83",
+          "expected_file": "workloads/expected/p07_S.expected.txt",
+          "expected_sha256": "e04c0e8d3d258b11d0d95bb6541e265e40fe878b9e3552d848a392f191381859"
+        },
+        "M": {
+          "n": 10000,
+          "input_file": "workloads/inputs/p07_M.json",
+          "input_sha256": "e2309ebd45e043e7189c1864164cd46fdbbd7fdc6b046a7d8e5612326695ff41",
+          "expected_file": "workloads/expected/p07_M.expected.txt",
+          "expected_sha256": "32163f262abeec0cc54c040675a9bae069524a30b1dee8d6f84c45fa24a94b40"
+        },
+        "L": {
+          "n": 50000,
+          "input_file": "workloads/inputs/p07_L.json",
+          "input_sha256": "87033c5f982393b78a8bc86adb693ea008ff86f5b563ea0499a8a6e0499029d7",
+          "expected_file": "workloads/expected/p07_L.expected.txt",
+          "expected_sha256": "babd1f671bd03950de30508d2ff94c8826cf3ca3d34056c9d8977c0a861b76f3"
+        }
+      }
+    },
+    {
+      "id": "P08",
+      "name": "files",
+      "family": "Fichiers",
+      "input_kind": "file:text",
+      "output_kind": "stdout",
+      "sizes": {
+        "S": {
+          "n": 10000,
+          "input_file": "workloads/inputs/p08_S.txt",
+          "input_sha256": "8c775a6b2f3c5624acc8c46931f04249948b2fd3a7e46a9df39b2542a7a48bf0",
+          "expected_file": "workloads/expected/p08_S.expected.txt",
+          "expected_sha256": "f6ed934f52213a5a81ca68aa885b6a9ded78753439be964448a2f386f3cc410d"
+        },
+        "M": {
+          "n": 100000,
+          "input_file": "workloads/inputs/p08_M.txt",
+          "input_sha256": "ccf0404a1c2c709fbe870e82d280e5449bc939d4bcc6671ce1ffd8bf556413b4",
+          "expected_file": "workloads/expected/p08_M.expected.txt",
+          "expected_sha256": "1f8df6632656b5d5f7994b735e61f24d0b24a23f0cec35ede672af498f99c914"
+        },
+        "L": {
+          "n": 500000,
+          "input_file": "workloads/inputs/p08_L.txt",
+          "input_sha256": "55f7ec98eb313b9db1a22878a10e33dbfe0291f1c262ccb6a5ba274e4bebaa71",
+          "expected_file": "workloads/expected/p08_L.expected.txt",
+          "expected_sha256": "d5664ea01d0c28dde34e1379b2a4d0a618b01023808ca6ea29fa5fe71a5aacb1"
+        }
+      }
+    },
+    {
+      "id": "P09",
+      "name": "lazy_stream",
+      "family": "Streams paresseux",
+      "input_kind": "arg:n",
+      "output_kind": "stdout",
+      "sizes": {
+        "S": {
+          "n": 100000,
+          "input_file": null,
+          "input_sha256": null,
+          "expected_file": "workloads/expected/p09_S.expected.txt",
+          "expected_sha256": "64217946ab52c3592c15d46227321e487e35cb5b52d92ff9ce0cc71cdd03f1fd"
+        },
+        "M": {
+          "n": 1000000,
+          "input_file": null,
+          "input_sha256": null,
+          "expected_file": "workloads/expected/p09_M.expected.txt",
+          "expected_sha256": "00790ffacfc518a89bd1a0db22a19d20b223aaae29ef90823ce516ca60ee81f2"
+        },
+        "L": {
+          "n": 5000000,
+          "input_file": null,
+          "input_sha256": null,
+          "expected_file": "workloads/expected/p09_L.expected.txt",
+          "expected_sha256": "03e81f4ab1215fe8ea5022f28be21b1e4bc152cd35b8d0b42e372781335e8d3a"
+        }
+      }
+    },
+    {
+      "id": "P10",
+      "name": "recursion",
+      "family": "Récursion",
+      "input_kind": "arg:n",
+      "output_kind": "stdout",
+      "sizes": {
+        "S": {
+          "n": 30,
+          "input_file": null,
+          "input_sha256": null,
+          "expected_file": "workloads/expected/p10_S.expected.txt",
+          "expected_sha256": "075f05ee43b037ba7d8f2adf20cb429e07376cf8015c447dc5ab07ecc119387c"
+        },
+        "M": {
+          "n": 35,
+          "input_file": null,
+          "input_sha256": null,
+          "expected_file": "workloads/expected/p10_M.expected.txt",
+          "expected_sha256": "b9d91b2026347028b157cac8a236538c75444083fae725006e96f697c2831a62"
+        },
+        "L": {
+          "n": 39,
+          "input_file": null,
+          "input_sha256": null,
+          "expected_file": "workloads/expected/p10_L.expected.txt",
+          "expected_sha256": "02ab103c58dd6ab9bb0fe0e488ca2701422355cb7a0cfc503ddb649b7b16877a"
+        }
+      }
+    },
+    {
+      "id": "P11",
+      "name": "array_transform",
+      "family": "Transformations de tableaux",
+      "input_kind": "arg:n",
+      "output_kind": "stdout",
+      "sizes": {
+        "S": {
+          "n": 100000,
+          "input_file": null,
+          "input_sha256": null,
+          "expected_file": "workloads/expected/p11_S.expected.txt",
+          "expected_sha256": "b4c61434cf66a7780b7505f316d3f7f48b9af151c38dca45e36d4b304c6c55fb"
+        },
+        "M": {
+          "n": 1000000,
+          "input_file": null,
+          "input_sha256": null,
+          "expected_file": "workloads/expected/p11_M.expected.txt",
+          "expected_sha256": "2084667d030347b0c2c71d1480617b893a2c22bdfde68c55f9908078788a7220"
+        },
+        "L": {
+          "n": 5000000,
+          "input_file": null,
+          "input_sha256": null,
+          "expected_file": "workloads/expected/p11_L.expected.txt",
+          "expected_sha256": "a4a62273750685ddc4a92ceaa8b3c00a7f2ebd74ffc91a6df5670f80df3784bd"
+        }
+      }
+    },
+    {
+      "id": "P12",
+      "name": "aggregation",
+      "family": "Agrégations",
+      "input_kind": "arg:n",
+      "output_kind": "stdout",
+      "sizes": {
+        "S": {
+          "n": 100000,
+          "input_file": null,
+          "input_sha256": null,
+          "expected_file": "workloads/expected/p12_S.expected.txt",
+          "expected_sha256": "664c1f9c001caca924705e94cedfefcf3beb010d7bbdbc46d34a324899c2101e"
+        },
+        "M": {
+          "n": 1000000,
+          "input_file": null,
+          "input_sha256": null,
+          "expected_file": "workloads/expected/p12_M.expected.txt",
+          "expected_sha256": "00a1faf6075880a82d5a242d2698d2c110a5c4079d6986d5ecd6232c2152c8f4"
+        },
+        "L": {
+          "n": 5000000,
+          "input_file": null,
+          "input_sha256": null,
+          "expected_file": "workloads/expected/p12_L.expected.txt",
+          "expected_sha256": "7ec4488a77d761c7e18ed9594277cca563ff846d30ed942762b60e8523765704"
+        }
+      }
+    }
+  ]
+}

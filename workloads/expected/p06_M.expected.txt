@@ -1,0 +1,1 @@
+len=100000 count_na=2898 count_e=5797 count_bar=5798 hash=4f3b9cbe747e7787

@@ -1,0 +1,1 @@
+count=5000000 sum=-2500000 min=-5000 max=4999 cat_checksum=102500000
