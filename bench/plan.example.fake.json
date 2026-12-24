@@ -1,0 +1,19 @@
+{
+  "schema": "zyq-bench-plan-v1",
+  "description": "Example fake plan for runner smoke test. NOT a performance benchmark.",
+  "cases": [
+    {
+      "workload": "P01",
+      "size": "S",
+      "language": "fake",
+      "implementation": "cat-expected",
+      "runtime": "fake-shell",
+      "build": null,
+      "run": {
+        "argv": ["sh", "-c", "cat {expected_file}"],
+        "timeout_s": 10
+      },
+      "notes": "Produces the canonical expected output; used only to validate runner plumbing."
+    }
+  ]
+}
